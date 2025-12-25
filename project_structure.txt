@@ -1,0 +1,17 @@
+10_azure-observability-operations/
+├── 00_docs/
+│   ├── goal-and-scope.md
+│   └── observability-notes.md
+├── 01_iac/
+│   ├── bicep/
+│   │   ├── main.bicep
+│   │   └── modules/
+│   │       ├── log-analytics.bicep
+│   │       └── diagnostics.bicep
+│   └── params/
+│       └── dev.bicepparam
+├── 02_ops/
+│   └── scripts/
+│       └── deploy.sh
+├── README.md
+└── project_structure.txt

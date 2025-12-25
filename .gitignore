@@ -1,0 +1,16 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Bicep build artifacts
+*.json
+*.bicep.build.json
+
+# Logs
+*.log
+
+# Temp
+tmp/
+temp/
